@@ -1,16 +1,25 @@
-## Hi there 👋
+# Merhaba, ben Sadık Özdoğan
 
-<!--
-**sadikozdogan/sadikozdogan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web geliştirme ve WordPress geliştirme alanlarında çalışıyorum. Kullanılabilir, düzenli ve sürdürülebilir web projeleri üretmeye önem veriyorum.
 
-Here are some ideas to get you started:
+## Çalışma alanlarım
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- WordPress tema geliştirme
+- WordPress eklenti geliştirme
+- PHP ve JavaScript
+- HTML5 ve CSS3
+- SCSS ve Bootstrap
+- Kullanıcı odaklı, erişilebilir web arayüzleri
+
+GitHub profilimde geliştirdiğim WordPress tema ve eklentilerinin yanı sıra farklı web projelerimi paylaşıyorum.
+
+## Web sitelerim
+
+- [sadikozdogan.com.tr](https://www.sadikozdogan.com.tr)
+- [sadikozdogan.com](https://sadikozdogan.com)
+- [sadikozdogan.tr](https://sadikozdogan.tr)
+- [Programlama Evi](https://programlamaevi.com.tr)
+
+## İlgi alanlarım
+
+WordPress, içerik yönetim sistemleri, web standartları, erişilebilirlik, sunucu yönetimi ve internet yayıncılığı üzerine çalışıyor; öğrendiklerimi yazılarım ve projelerim aracılığıyla paylaşmayı sürdürüyorum.
