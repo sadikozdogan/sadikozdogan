@@ -12,7 +12,7 @@ WordPress temaları, eklentiler ve Django tabanlı web uygulamaları geliştiriy
 - [sadikozdogan.com.tr](https://sadikozdogan.com.tr) · WordPress ve SEO üzerine kişisel blogum
 - [sadikozdogan.tr](https://sadikozdogan.tr) · WordPress çözümleri ve proje merkezim
 - [programlamaevi.com.tr](https://programlamaevi.com.tr) · Programlama dersleri ve yazılım rehberleri
-- [imagefilex.com](https://imagefilex.com) · Çevrim içi görsel dönüştürme ve optimizasyon araçları
+- [imagefilex.com.tr](https://www.imagefilex.com.tr/) · Çevrim içi görsel dönüştürme ve optimizasyon araçları
 - [ahmetcabitci.com.tr](https://ahmetcabitci.com.tr) · Geliştirdiğim kişisel blog ve teknoloji sitesi
 - [ozangaripoglu.com](https://ozangaripoglu.com) · Geliştirdiğim şiir ve edebiyat sitesi
 
